@@ -189,8 +189,9 @@ a { color: inherit; text-decoration: none; }
 .section-kicker { margin:0 0 12px; color:#8a8e8b; font-size:9px; font-weight:800; letter-spacing:1.8px; }
 .checklist-section h2,.process-section h2 { max-width:800px; margin:0; font:700 clamp(30px,5vw,56px)/1.04 var(--display); letter-spacing:-.015em; }
 .checklist { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 34px; padding:0; margin:34px 0 25px; list-style:none; }
-.checklist li { position:relative; padding:18px 8px 18px 34px; border-bottom:1px solid #dfdfd9; font-size:15px; line-height:1.55; }
-.checklist li::before { content:""; position:absolute; left:2px; top:23px; width:14px; height:14px; border:1px solid var(--accent); }
+.checklist li { padding:0; border-bottom:1px solid #dfdfd9; font-size:15px; line-height:1.55; }
+.checklist li label { min-height:56px; display:flex; align-items:center; gap:13px; padding:12px 8px; cursor:pointer; }
+.checklist li input { width:17px; height:17px; flex:0 0 17px; margin:0; accent-color:var(--accent); }
 .checklist-conclusion { max-width:800px; margin:28px 0 24px; font-size:17px; font-weight:700; line-height:1.6; }
 .process-section { padding:82px 0 92px; color:#fff; background:var(--deep); }
 .process-section .section-kicker { color:#e5c779; }
