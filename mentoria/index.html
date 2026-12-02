@@ -44,14 +44,14 @@ fbq('init','3344912525696546');fbq('track','PageView');
 <script>
 // Trocar pelas informações oficiais antes de publicar.
 const VIDEO_ID='Hm977CMvMY8';
-const PITCH_SECONDS=7*60;
+const PITCH_SECONDS=190;
 const APPLICATION_ENDPOINT='https://script.google.com/macros/s/AKfycbx35PqLJTWf6F9qk6r0ijeyJm4xpSY_G7BRxXi6KoypiicVRVFBRw7UW5bKSTy41YzJmA/exec';
 const PIXEL_ID='3344912525696546';
 let unlocked=false,player=null,videoEvents={};
 function fb(event,...args){try{if(typeof fbq==='function')fbq(event,...args)}catch(_){}}
 function unlock(){if(unlocked)return;unlocked=true;document.querySelectorAll('.pitch-cta').forEach(x=>x.style.display='block');const bar=document.getElementById('mobile-bar');if(bar)bar.classList.add('show');try{localStorage.setItem('validacao_cta_unlocked','1')}catch(_){}fb('trackCustom','VSL_PitchPoint')}
 try{if(localStorage.getItem('validacao_cta_unlocked')==='1')unlock()}catch(_){}
-setTimeout(unlock,240000);
+setTimeout(unlock,200000);
 const qs=[
 {label:'Qual é o seu nome completo?',type:'text',name:'nome',placeholder:'Nome e sobrenome',required:true},
 {label:'Qual é o seu WhatsApp com DDD?',type:'tel',name:'whatsapp',placeholder:'(11) 99999-9999',required:true},
