@@ -1,0 +1,147 @@
+/* Identidade institucional de Daniel Vieira */
+:is(.governance-home, .training-page) {
+  --deep: #050B16;
+  --deep-2: #101824;
+  --onyx: #171717;
+  --paper: #050B16;
+  --white: #F5F1E8;
+  --ink: #F5F1E8;
+  --gold: #C9A35C;
+  --accent: var(--gold);
+  --muted: #D1C9BA;
+  --display: "Cormorant Garamond", Georgia, serif;
+  background: var(--deep);
+  color: var(--ink);
+}
+:is(.governance-home, .training-page) a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 5px;
+}
+.governance-home section[id] { scroll-margin-top: 92px; }
+.governance-home .profile-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  align-items: center;
+  padding: 10px max(24px, calc((100% - 1200px) / 2));
+  background: rgba(5, 11, 22, .97);
+  border-bottom: 1px solid rgba(201, 163, 92, .26);
+}
+.premium-brand { display: flex; align-items: center; gap: 14px; }
+.premium-brand img { width: 42px; height: 42px; object-fit: contain; }
+.premium-brand span { display: grid; gap: 3px; }
+.premium-brand strong { font: 600 22px/1 var(--display); letter-spacing: .08em; }
+.premium-brand small { color: var(--gold); font-size: 10px; letter-spacing: .09em; }
+.premium-nav { display: flex; flex-wrap: wrap; gap: clamp(12px, 2.5vw, 32px); align-items: center; }
+.premium-nav a { color: var(--muted); font-size: 12px; padding-block: 8px; }
+.premium-nav a:hover { color: var(--gold); }
+.governance-home .mentor-hero {
+  min-height: min(760px, 85svh);
+  padding-inline: max(24px, calc((100% - 1200px) / 2));
+  background: var(--deep);
+}
+.governance-home .profile-backdrop { background: var(--deep); }
+.governance-home .profile-backdrop::before { content: none; }
+.governance-home .profile-backdrop img {
+  inset: 0 0 0 auto;
+  width: 54%;
+  object-position: center 30%;
+  opacity: 1;
+}
+.governance-home .profile-backdrop::after {
+  background: linear-gradient(90deg, #050B16 42%, rgba(5, 11, 22, .77) 51%, transparent 76%),
+              linear-gradient(0deg, #050B16, transparent 34%);
+}
+.governance-home .mentor-hero .profile-content { width: min(59%, 690px); padding-block: 64px; }
+.governance-home .mentor-hero .profile-content h1 {
+  font: 600 clamp(48px, 6vw, 90px)/.96 var(--display) !important;
+  text-wrap: balance;
+}
+.governance-home .profile-content h1 em,
+.governance-home .profile-content .eyebrow,
+.governance-home .section-kicker,
+.governance-home .pathways-heading .eyebrow,
+.governance-home .simple-icon { color: var(--gold); }
+.governance-home .profile-summary,
+.governance-home .mentor-credibility { color: var(--muted); }
+.governance-home .mentor-button-primary {
+  color: var(--deep);
+  background: var(--gold);
+  border-color: var(--gold);
+}
+.governance-home .mentor-button-primary:hover {
+  color: var(--deep);
+  background: #E5C78F;
+  border-color: #E5C78F;
+}
+.governance-home .mentor-button-secondary { color: var(--white); border-color: var(--gold); }
+.governance-home .mentor-button-secondary:hover { color: var(--deep); background: var(--white); }
+.governance-home .for-whom-section,
+.governance-home .who-section,
+.governance-home .pathways-panel { border-top: 1px solid rgba(201, 163, 92, .24); }
+.governance-home .for-whom-section { background: var(--onyx); }
+.governance-home .who-section { background: var(--deep-2); }
+.governance-home .pathways-panel { background: var(--deep); }
+.governance-home :is(.for-whom-section, .who-section, .pathways-heading) h2 {
+  color: var(--white);
+  font: 600 clamp(39px, 5vw, 64px)/1 var(--display);
+}
+.governance-home .for-whom-card { min-height: 0; background: transparent; border-top: 1px solid var(--gold); }
+.governance-home .for-whom-card h3 { color: var(--white); font: 600 28px/1.08 var(--display); }
+.governance-home .for-whom-card p,
+.governance-home .who-copy > p:not(.section-kicker),
+.governance-home .pathways-footer { color: var(--muted); }
+.governance-home .who-photo::before { border-color: var(--gold); }
+.governance-home .path-card {
+  background: var(--deep-2);
+  border: 1px solid rgba(201, 163, 92, .34);
+  min-height: 205px;
+  box-shadow: none;
+}
+.governance-home .path-card::before { background: linear-gradient(120deg, transparent, rgba(201, 163, 92, .06)); }
+.governance-home .governance-mentoria { border-color: var(--gold); }
+.governance-home .card-copy { max-width: none; padding-right: 32px; }
+.governance-home .card-copy small { font-size: 13px; }
+.governance-home .card-copy strong span,
+.governance-home .card-number,
+.governance-home .closing-section > span,
+.governance-home .pathways-footer a { color: var(--gold); }
+.governance-home .card-arrow {
+  right: -4px;
+  width: 28px;
+  height: 28px;
+  border-radius: 0;
+  color: var(--gold);
+  background: transparent;
+}
+.governance-home .closing-section {
+  padding-block: clamp(40px, 7vw, 86px);
+  background: var(--onyx);
+  border-block: 1px solid rgba(201, 163, 92, .37);
+}
+.governance-home .closing-section p { font: 600 clamp(32px, 4.3vw, 56px)/1.04 var(--display); }
+.training-page :is(.training-header, .training-section, .training-footer) { border-color: rgba(201, 163, 92, .35); }
+.training-page :is(.featured-course, .resource-card) { background: var(--deep-2); border-color: rgba(201, 163, 92, .35); }
+.training-page :is(.eyebrow, .back-link, .resource-card-copy small) { color: var(--gold); }
+.training-page :is(.section-description, .training-footer) { color: var(--muted); }
+.training-page .resource-card img { object-fit: contain; background: var(--onyx); }
+.training-page .featured-course > img { object-fit: contain; background: var(--onyx); }
+@media (max-width: 760px) {
+  .governance-home section[id] { scroll-margin-top: 112px; }
+  .governance-home .profile-header { flex-wrap: wrap; justify-content: start; gap: 4px 20px; padding-inline: 20px; }
+  .premium-nav { gap: 15px; }
+  .governance-home .mentor-hero { min-height: 0; padding-inline: 20px; overflow: visible; }
+  .governance-home .profile-backdrop { position: relative; height: clamp(260px, 72vw, 430px); margin-inline: -20px; }
+  .governance-home .profile-backdrop img { width: 100%; object-position: center 26%; }
+  .governance-home .profile-backdrop::after { background: linear-gradient(0deg, #050B16, transparent 40%); }
+  .governance-home .mentor-hero .profile-content { width: 100%; padding: 0 0 32px; }
+  .governance-home .mentor-hero .profile-content h1 { font-size: clamp(40px, 10.5vw, 62px) !important; }
+  .governance-home .profile-footer { margin-bottom: 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.governance-home, .training-page) { scroll-behavior: auto; }
+  :is(.governance-home, .training-page) *, :is(.governance-home, .training-page) *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
