@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentoria Individual de Escala Profissional · Daniel Vieira</title>
+<meta name="description" content="Aplicação para a Mentoria Individual de Escala Profissional, com Daniel Vieira.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#D4AF37;--gold2:#E8C766;--graf:#121419;--bg:#0B0C0F;--card:#16181E;--line:rgba(212,175,55,.45);--txt:#F4F2EC;--mut:rgba(244,242,236,.66)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--txt);font:400 16px/1.5 Inter,system-ui,sans-serif;min-height:100dvh;display:flex;flex-direction:column}
+.bar{height:4px;background:rgba(255,255,255,.08)}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .35s}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:28px 20px 40px}
+.wrap{width:100%;max-width:560px}
+.kicker{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+h1{font:700 30px/1.2 Sora,sans-serif;margin:10px 0 8px}
+.sub{color:var(--mut);margin-bottom:26px}
+.step{display:none;animation:in .3s}
+.step.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.num{font:600 13px Inter,sans-serif;color:var(--gold);margin-bottom:8px}
+label.q{display:block;font:600 21px/1.35 Sora,sans-serif;margin-bottom:6px}
+.hint{color:var(--mut);font-size:14px;margin-bottom:14px}
+input[type=text],input[type=tel],textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--txt);font:400 17px Inter,sans-serif;padding:15px 16px;outline:none}
+input:focus,textarea:focus{border-color:var(--gold)}
+textarea{min-height:120px;resize:vertical}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--txt);font:500 16px Inter,sans-serif;padding:15px 16px;cursor:pointer}
+.opt .k{flex:none;width:26px;height:26px;border:1px solid var(--line);border-radius:7px;display:grid;place-items:center;font:600 13px Inter,sans-serif;color:var(--gold)}
+.opt.sel{border-color:var(--gold);background:rgba(212,175,55,.12)}
+.nav{display:flex;align-items:center;gap:14px;margin-top:24px}
+.next{background:var(--gold);color:var(--graf);border:0;border-radius:12px;font:700 16px Inter,sans-serif;padding:14px 26px;cursor:pointer}
+.next:hover{background:var(--gold2)}
+.back{background:none;border:0;color:var(--mut);font:500 15px Inter,sans-serif;cursor:pointer;padding:8px}
+.err{color:#F08A80;font-size:14px;margin-top:10px;min-height:20px}
+.done{text-align:left}
+.done .seal{width:54px;height:54px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:24px;margin-bottom:18px}
+footer{padding:0 20px 26px;text-align:center;color:var(--mut);font-size:12px}
+.hp{position:absolute;left:-9999px;opacity:0}
+</style>
+</head>
+<body>
+<div class="bar"><i id="bar"></i></div>
+<main><div class="wrap">
+<p class="kicker">Daniel Vieira</p>
+<h1>Mentoria Individual de Escala Profissional</h1>
+<p class="sub">Aplicação para uma das vagas. Responda com calma: é a partir daqui que eu entendo se faz sentido avançarmos.</p>
+
+<form id="form" novalidate>
+<input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+
+<section class="step" data-field="nome">
+<p class="num">1 de 7</p>
+<label class="q" for="nome">Qual é o seu nome completo?</label>
+<p class="hint">Como você quer ser chamado.</p>
+<input type="text" id="nome" name="nome" autocomplete="name" placeholder="Seu nome completo">
+</section>
+
+<section class="step" data-field="whatsapp">
+<p class="num">2 de 7</p>
+<label class="q" for="whatsapp">Qual é o seu WhatsApp?</label>
+<p class="hint">Com DDD. É por ele que eu retorno sobre a sua aplicação.</p>
+<input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(19) 99999-9999">
+</section>
+
+<section class="step" data-field="instagram">
+<p class="num">3 de 7</p>
+<label class="q" for="instagram">Qual é o seu Instagram?</label>
+<p class="hint">Seu @, para eu conhecer um pouco do seu trabalho.</p>
+<input type="text" id="instagram" name="instagram" placeholder="@seuinstagram">
+</section>
+
+<section class="step" data-field="momento">
+<p class="num">4 de 7</p>
+<label class="q" for="momento">Por que você acredita que a mentoria é o programa ideal para você agora?</label>
+<p class="hint">Conte o seu momento profissional hoje e o que você quer destravar.</p>
+<textarea id="momento" name="momento" placeholder="Escreva aqui"></textarea>
+</section>
+
+<section class="step" data-field="vaga">
+<p class="num">5 de 7</p>
+<label class="q" for="vaga">Por que você acredita que uma vaga deveria ser sua?</label>
+<p class="hint">O que você traz para o processo: compromisso, momento, disposição.</p>
+<textarea id="vaga" name="vaga" placeholder="Escreva aqui"></textarea>
+</section>
+
+<section class="step" data-field="investimento">
+<p class="num">6 de 7</p>
+<label class="q">Sobre o investimento, como você prefere avançar?</label>
+<p class="hint">Escolha a opção que faz sentido para você hoje.</p>
+<div class="opts" id="opts">
+<button type="button" class="opt" data-v="À vista"><span class="k">A</span>À vista</button>
+<button type="button" class="opt" data-v="Parcelado"><span class="k">B</span>Parcelado</button>
+<button type="button" class="opt" data-v="Combinar um formato"><span class="k">C</span>Combinar um formato</button>
+<button type="button" class="opt" data-v="Outro formato"><span class="k">D</span>Outro formato</button>
+</div>
+<input type="hidden" id="investimento" name="investimento">
+</section>
+
+<section class="step" data-field="resultado">
+<p class="num">7 de 7</p>
+<label class="q" for="resultado">O que tem que ter acontecido durante o programa para a experiência ter valido a pena?</label>
+<p class="hint">O resultado concreto que você espera ao final.</p>
+<textarea id="resultado" name="resultado" placeholder="Escreva aqui"></textarea>
+</section>
+
+<div class="nav">
+<button type="button" class="back" id="back" hidden>← Voltar</button>
+<button type="button" class="next" id="next">Responder →</button>
+</div>
+<p class="err" id="err"></p>
+</form>
+
+<div class="done" id="done" hidden>
+<div class="seal">✓</div>
+<h1>Aplicação recebida.</h1>
+<p class="sub">Obrigado pela confiança. Eu leio cada aplicação pessoalmente e retorno pelo WhatsApp que você informou.</p>
+</div>
+</div></main>
+<footer>comercial@axiscorporate.com.br · © Daniel Vieira</footer>
+
+<script>
+const steps=[...document.querySelectorAll('.step')];
+const bar=document.getElementById('bar'),err=document.getElementById('err');
+const next=document.getElementById('next'),back=document.getElementById('back');
+let i=0;
+function show(){
+  steps.forEach((s,k)=>s.classList.toggle('on',k===i));
+  bar.style.width=((i+1)/steps.length*100)+'%';
+  back.hidden=i===0;
+  next.textContent=i===steps.length-1?'Enviar aplicação':'Responder →';
+  err.textContent='';
+  const f=steps[i].querySelector('input:not([type=hidden]),textarea');
+  if(f)setTimeout(()=>f.focus(),60);
+}
+function valid(){
+  const field=steps[i].dataset.field;
+  const el=document.getElementById(field);
+  const v=(el.value||'').trim();
+  if(field==='nome'&&v.length<3)return 'Escreva o seu nome completo.';
+  if(field==='whatsapp'&&v.replace(/\D/g,'').length<10)return 'Informe um WhatsApp válido, com DDD.';
+  if(field==='investimento'&&!v)return 'Escolha uma opção para continuar.';
+  if(!v)return 'Responda para continuar.';
+  return '';
+}
+document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));
+  b.classList.add('sel');
+  document.getElementById('investimento').value=b.dataset.v;
+  err.textContent='';
+  setTimeout(()=>next.click(),280);
+}));
+back.addEventListener('click',()=>{if(i>0){i--;show();}});
+next.addEventListener('click',async()=>{
+  const e=valid();
+  if(e){err.textContent=e;return;}
+  if(i<steps.length-1){i++;show();return;}
+  next.disabled=true;next.textContent='Enviando...';
+  const data=new FormData(document.getElementById('form'));
+  data.append('_subject','Nova aplicação · Mentoria Individual de Escala Profissional');
+  data.append('_template','table');
+  data.append('_cc','danielaguileravieira@gmail.com');
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/comercial@axiscorporate.com.br',{method:'POST',headers:{'Accept':'application/json'},body:data});
+    if(!r.ok)throw new Error();
+    document.getElementById('form').hidden=true;
+    document.getElementById('done').hidden=false;
+    bar.style.width='100%';
+    window.scrollTo(0,0);
+  }catch(_){
+    next.disabled=false;next.textContent='Enviar aplicação';
+    err.textContent='Não consegui enviar agora. Tente de novo em instantes.';
+  }
+});
+document.getElementById('form').addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target.tagName!=='TEXTAREA'){e.preventDefault();next.click();}
+});
+show();
+</script>
+</body>
+</html>
