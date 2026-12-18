@@ -126,7 +126,20 @@ footer{padding:0 20px 26px;text-align:center;color:var(--mut);font-size:12px}
 const steps=[...document.querySelectorAll('.step')];
 const bar=document.getElementById('bar'),err=document.getElementById('err');
 const next=document.getElementById('next'),back=document.getElementById('back');
-let i=0;
+let i=0,partialSent=false;
+function sendPartial(){
+  if(partialSent)return;
+  partialSent=true;
+  const data=new FormData();
+  data.append('nome',document.getElementById('nome').value.trim());
+  data.append('whatsapp',document.getElementById('whatsapp').value.trim());
+  data.append('instagram',document.getElementById('instagram').value.trim());
+  data.append('status','Aplicação iniciada — contato coletado, formulário ainda não concluído');
+  data.append('_subject','Aplicação iniciada (parcial) · Mentoria Individual de Escala Profissional');
+  data.append('_template','table');
+  data.append('_cc','danielaguileravieira@gmail.com');
+  fetch('https://formsubmit.co/ajax/comercial@axiscorporate.com.br',{method:'POST',headers:{'Accept':'application/json'},body:data}).catch(()=>{});
+}
 function show(){
   steps.forEach((s,k)=>s.classList.toggle('on',k===i));
   bar.style.width=((i+1)/steps.length*100)+'%';
@@ -157,7 +170,10 @@ back.addEventListener('click',()=>{if(i>0){i--;show();}});
 next.addEventListener('click',async()=>{
   const e=valid();
   if(e){err.textContent=e;return;}
-  if(i<steps.length-1){i++;show();return;}
+  if(i<steps.length-1){
+    if(steps[i].dataset.field==='instagram')sendPartial();
+    i++;show();return;
+  }
   next.disabled=true;next.textContent='Enviando...';
   const data=new FormData(document.getElementById('form'));
   data.append('_subject','Nova aplicação · Mentoria Individual de Escala Profissional');
