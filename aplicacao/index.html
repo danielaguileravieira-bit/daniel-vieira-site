@@ -40,6 +40,8 @@ textarea{min-height:120px;resize:vertical}
 .done .seal{width:54px;height:54px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:24px;margin-bottom:18px}
 footer{padding:0 20px 26px;text-align:center;color:var(--mut);font-size:12px}
 .hp{position:absolute;left:-9999px;opacity:0}
+.video{margin:0 0 24px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.video video{display:block;width:100%;height:auto}
 </style>
 </head>
 <body>
@@ -48,6 +50,12 @@ footer{padding:0 20px 26px;text-align:center;color:var(--mut);font-size:12px}
 <p class="kicker">Daniel Vieira</p>
 <h1>Mentoria Individual de Escala Profissional</h1>
 <p class="sub">Aplicação para uma das vagas. Responda com calma: é a partir daqui que eu entendo se faz sentido avançarmos.</p>
+
+<div class="video" id="videoBox">
+<video id="introVideo" controls playsinline preload="metadata">
+<source src="https://muse.ai/files/1388328214374563/1167486178992417/6wdj2re4ppegqkin7kibg8d0/aplicacao.mp4" type="video/mp4">
+</video>
+</div>
 
 <form id="form" novalidate>
 <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
@@ -143,6 +151,8 @@ function sendPartial(){
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:data}).catch(()=>{});
 }
 function show(){
+  const vb=document.getElementById('videoBox');
+  if(vb)vb.hidden=i>0;
   steps.forEach((s,k)=>s.classList.toggle('on',k===i));
   bar.style.width=((i+1)/steps.length*100)+'%';
   back.hidden=i===0;
