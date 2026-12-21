@@ -133,6 +133,16 @@ footer{padding:0 20px 26px;text-align:center;color:var(--mut);font-size:12px}
 <footer>comercial@axiscorporate.com.br · © Daniel Vieira</footer>
 
 <script>
+const origem=(new URLSearchParams(location.search).get('origem')||'sem-origem').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,30)||'sem-origem';
+const medidos=new Set();
+function medir(evento){
+  const chave=evento+'-'+origem;
+  if(medidos.has(chave))return;
+  medidos.add(chave);
+  fetch('https://abacus.jasoncameron.dev/hit/dv-aplicacao-medicao-2026/'+chave,{keepalive:true}).catch(()=>{});
+  fetch('https://abacus.jasoncameron.dev/hit/dv-aplicacao-medicao-2026/'+evento+'-total',{keepalive:true}).catch(()=>{});
+}
+medir('acesso');
 const steps=[...document.querySelectorAll('.step')];
 const bar=document.getElementById('bar'),err=document.getElementById('err');
 const next=document.getElementById('next'),back=document.getElementById('back');
@@ -144,6 +154,7 @@ function sendPartial(){
   data.append('nome',document.getElementById('nome').value.trim());
   data.append('whatsapp',document.getElementById('whatsapp').value.trim());
   data.append('instagram',document.getElementById('instagram').value.trim());
+  data.append('origem',origem);
   data.append('status','Aplicação iniciada — contato coletado, formulário ainda não concluído');
   data.append('access_key','44ec6964-a5ed-40f6-bea8-687de5d832c1');
   data.append('subject','Aplicação iniciada (parcial) · Mentoria Individual de Escala Profissional');
@@ -151,6 +162,10 @@ function sendPartial(){
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:data}).catch(()=>{});
 }
 function show(){
+  if(i>=1)medir('passou-p1');
+  if(i>=3)medir('passou-p3');
+  if(i>=5)medir('chegou-p6');
+  if(i>=6)medir('passou-p6');
   const vb=document.getElementById('videoBox');
   if(vb)vb.hidden=i>0;
   steps.forEach((s,k)=>s.classList.toggle('on',k===i));
@@ -188,6 +203,7 @@ next.addEventListener('click',async()=>{
   }
   next.disabled=true;next.textContent='Enviando...';
   const data=new FormData(document.getElementById('form'));
+  data.append('origem',origem);
   data.append('access_key','44ec6964-a5ed-40f6-bea8-687de5d832c1');
   data.append('subject','Nova aplicação · Mentoria Individual de Escala Profissional');
   data.append('from_name','Aplicação Mentoria');
@@ -197,6 +213,7 @@ next.addEventListener('click',async()=>{
     const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:data,signal:ctrl.signal});
     clearTimeout(timer);
     if(!r.ok)throw new Error();
+    medir('concluiu');
     document.getElementById('form').hidden=true;
     const nome=document.getElementById('nome').value.trim();
     if(nome)document.getElementById('calendlyBtn').href='https://calendly.com/danielaguileravieira/30min?name='+encodeURIComponent(nome);
