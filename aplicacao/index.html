@@ -43,6 +43,23 @@ footer{padding:0 20px 26px;text-align:center;color:var(--mut);font-size:12px}
 .video{margin:0 0 24px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
 .video video{display:block;width:100%;height:auto}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3344912525696546');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3344912525696546&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 <div class="bar"><i id="bar"></i></div>
@@ -139,6 +156,7 @@ function medir(evento){
   const chave=evento+'-'+origem;
   if(medidos.has(chave))return;
   medidos.add(chave);
+  if (window.fbq) fbq('trackCustom', 'Aplicacao_' + evento, {origem: origem});
   fetch('https://abacus.jasoncameron.dev/hit/dv-aplicacao-medicao-2026/'+chave,{keepalive:true}).catch(()=>{});
   fetch('https://abacus.jasoncameron.dev/hit/dv-aplicacao-medicao-2026/'+evento+'-total',{keepalive:true}).catch(()=>{});
 }
