@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Cursos, conteúdos e materiais práticos de desenvolvimento profissional e empresarial com Daniel Vieira e AXIS.">
-  <meta name="theme-color" content="#071D1B">
+  <meta name="theme-color" content="#0C0C0C">
   <title>Treinamentos | Daniel Vieira</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,6 +43,16 @@ document.addEventListener('click', function (e) {
   }
 }, true);
 </script>
+<style>
+body.training-page{--deep:#0c0c0c;--deep-2:#151412;--onyx:#151412;--gold:#d4aa50;--accent:var(--gold);--white:#f5f1e8;--ink:var(--white);--muted:#bcb7ad;background:var(--deep);color:var(--white)}
+.training-page .training-intro>p:last-child{color:var(--muted)}.training-page .training-intro{padding:52px 0 40px}.training-page .training-intro h1{font-size:clamp(44px,6.4vw,74px)}
+.training-page :is(.featured-course,.resource-card){border:1px solid #393127;border-radius:11px;overflow:hidden}.training-page .section-index{display:none}
+.leadership-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.language-title{font-size:15px;margin:25px 0 13px;color:#e1c58d;font-weight:650}
+.leadership-card{border:1px solid #393127;border-radius:10px;background:linear-gradient(140deg,#211b13,#151412 80%);padding:22px;display:flex;flex-direction:column;gap:13px;min-height:210px;transition:border-color .2s,transform .2s}
+.leadership-card:hover{border-color:var(--gold);transform:translateY(-2px)}.leadership-card strong{font-size:21px;line-height:1.2;letter-spacing:-.4px}.leadership-card p{font-size:14px;color:var(--muted);line-height:1.55;margin:0;flex:1}.leadership-format{color:var(--gold);font-size:9px;letter-spacing:1.3px;font-weight:700}.leadership-cta{color:var(--gold);font-size:11px;font-weight:700}
+@media(max-width:760px){.leadership-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.leadership-card{padding:19px;min-height:195px}.leadership-card strong{font-size:19px}}
+@media(max-width:520px){.leadership-grid{grid-template-columns:1fr}.leadership-card{min-height:0}.training-page .training-intro{padding:38px 0 30px}}
+</style>
 </head>
 <body class="training-page">
   <main class="training-shell">
@@ -57,7 +67,7 @@ document.addEventListener('click', function (e) {
     <section class="training-intro">
       <p class="eyebrow"><span></span> CONHECIMENTO APLICADO</p>
       <h1>DESENVOLVIMENTO<br><em>NA PRÁTICA.</em></h1>
-      <p>Conhecimento aplicado à carreira, ao comportamento, às relações profissionais e à gestão empresarial.</p>
+      <p>Conhecimento aplicado à carreira, à liderança, às relações profissionais e à gestão empresarial. Cursos e materiais em português e espanhol.</p>
     </section>
 
     <section class="training-section video-section" aria-labelledby="video-title">
@@ -66,7 +76,7 @@ document.addEventListener('click', function (e) {
           <p class="eyebrow">FORMAÇÃO EM VÍDEO</p>
           <h2 id="video-title">Curso completo</h2>
         </div>
-        <span class="section-index">01 / 02</span>
+        
       </div>
       <a class="featured-course" href="https://axiscorporate.com.br/desenvolvimentoempresarial/" target="_blank" rel="noopener noreferrer" aria-label="Acessar Desenvolvimento Empresarial na Hotmart">
         <img src="Desenvolvimento%20Empresarial%20com%20Lideran%C3%A7a.png" alt="Capa do curso Desenvolvimento Empresarial" loading="lazy" decoding="async">
@@ -81,6 +91,11 @@ document.addEventListener('click', function (e) {
       </a>
     </section>
 
+    <section class="training-section leadership-section" aria-labelledby="leader-title"><div class="training-section-heading"><div><p class="eyebrow">DESENVOLVIMENTO DE LIDERANÇA</p><h2 id="leader-title">Materiais para líderes</h2><p class="section-description">Roteiros, guias e ferramentas para conversas, feedback e desenvolvimento de equipes.</p></div></div><h3 class="language-title">Em português</h3><div class="leadership-grid"><a class="leadership-card" href="https://hotmart.com/pt-br/marketplace/produtos/kit-do-lider-novo-25-roteiros-para-suas-primeiras-conversas-como-lider-axis/B109012120E" target="_blank" rel="noopener noreferrer"><span class="leadership-format">MATERIAL DIGITAL</span><strong>Kit do Líder Novo</strong><p>25 roteiros para as primeiras conversas como líder.</p><span class="leadership-cta">VER NA HOTMART ↗</span></a>
+<a class="leadership-card" href="https://hotmart.com/pt-br/marketplace/produtos/biblioteca-do-lider-5-guias-completos-de-lideranca-axis/C109012177S" target="_blank" rel="noopener noreferrer"><span class="leadership-format">MATERIAL DIGITAL</span><strong>Biblioteca do Líder</strong><p>Cinco guias completos de liderança para o dia a dia do gestor.</p><span class="leadership-cta">VER NA HOTMART ↗</span></a>
+<a class="leadership-card" href="https://hotmart.com/pt-br/marketplace/produtos/96-frases-prontas-para-avaliacao-de-desempenho-axis/C109012153U" target="_blank" rel="noopener noreferrer"><span class="leadership-format">MATERIAL DIGITAL</span><strong>96 Frases Prontas para Avaliação de Desempenho</strong><p>Frases organizadas por competências para orientar avaliações.</p><span class="leadership-cta">VER NA HOTMART ↗</span></a></div><h3 class="language-title" lang="es">En español</h3><div class="leadership-grid"><a class="leadership-card" href="https://hotmart.com/es/marketplace/productos/kit-del-lider-nuevo-25-guiones-para-tus-primeras-conversaciones-como-lider-axis/F108929143R" target="_blank" rel="noopener noreferrer" lang="es"><span class="leadership-format">MATERIAL DIGITAL</span><strong>Kit del Líder Nuevo</strong><p>25 guiones para tus primeras conversaciones como líder.</p><span class="leadership-cta">VER EN HOTMART ↗</span></a>
+<a class="leadership-card" href="https://hotmart.com/es/marketplace/productos/biblioteca-del-lider-5-guias-completas-de-liderazgo-axis/A109011069O" target="_blank" rel="noopener noreferrer" lang="es"><span class="leadership-format">MATERIAL DIGITAL</span><strong>Biblioteca del Líder</strong><p>Cinco guías completas de liderazgo para la gestión diaria.</p><span class="leadership-cta">VER EN HOTMART ↗</span></a>
+<a class="leadership-card" href="https://hotmart.com/es/marketplace/productos/96-frases-para-la-evaluacion-de-desempeno-plantilla-editable-axis/T108929232G" target="_blank" rel="noopener noreferrer" lang="es"><span class="leadership-format">MATERIAL DIGITAL</span><strong>96 Frases para la Evaluación de Desempeño</strong><p>Frases por competencias y plantilla editable.</p><span class="leadership-cta">VER EN HOTMART ↗</span></a></div></section>
     <section class="training-section resources-section" aria-labelledby="resources-title">
       <div class="training-section-heading">
         <div>
@@ -88,7 +103,7 @@ document.addEventListener('click', function (e) {
           <h2 id="resources-title">Guias e materiais práticos</h2>
           <p class="section-description">Conteúdos objetivos para desenvolver habilidades e ampliar repertório no ambiente profissional.</p>
         </div>
-        <span class="section-index">02 / 02</span>
+        
       </div>
 
       <div class="resource-grid">
