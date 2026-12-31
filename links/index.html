@@ -3,144 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daniel Vieira · Links</title>
-<meta name="description" content="Daniel Vieira · Para quem construiu família antes do patrimônio">
+<title>Daniel Vieira | Cursos, mentoria e negócios</title>
+<meta name="description" content="Gere renda nova com o que você já sabe, no seu negócio ou ensinando.">
+<meta name="theme-color" content="#121419">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://oficialdanielvieira.com.br/links/">
+<meta property="og:title" content="Daniel Vieira | Cursos, mentoria e negócios">
+<meta property="og:description" content="Gere renda nova com o que você já sabe, no seu negócio ou ensinando.">
+<meta property="og:image" content="https://oficialdanielvieira.com.br/1787015888861.jpg">
+<meta property="og:image:secure_url" content="https://oficialdanielvieira.com.br/1787015888861.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="400">
+<meta property="og:image:alt" content="Daniel Vieira">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-/* VOICE: sóbrio, corporativo, seletivo — autoridade sem cara de coach
-   IDEA: a foto como plano de fundo fixo; os links passam por cima, como vidro escuro
-   PICTURE: foto do Daniel ocupando toda a tela, escurecendo para baixo
-   COLOUR and TYPE: grafite #121419, branco, dourado #D4AF37; Sora + Inter
-   LAYOUT: coluna de celular (máx. 480px); links, card de Treinamentos, redes no fim */
 :root{--bgimg:url(../1787015888861.jpg);--bg:#121419;--white:#fff;--gold:#D4AF37;--gold2:#e6c65c;--graf:#1A1D23;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{background:var(--bg)}
 body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;color:var(--white);overflow-x:clip;min-height:100vh}
 a{color:inherit;text-decoration:none}
-
-/* fundo desfocado nas laterais (telas largas) */
 .blur{position:fixed;inset:-40px;background:var(--bgimg) center 30%/cover;filter:blur(28px) brightness(.3);z-index:0}
 .page{position:relative;z-index:1;max-width:480px;margin:0 auto;background:var(--bg);min-height:100vh;box-shadow:0 0 60px rgba(0,0,0,.6)}
-/* capa com a foto no topo */
-.hero{position:relative;height:min(80vh,600px);min-height:440px;background:var(--bgimg) 50% 8%/cover no-repeat;display:flex;align-items:flex-end;padding:0 22px 4px}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,20,25,0) 45%,rgba(18,20,25,.6) 72%,var(--bg) 100%)}
-.hero>div{position:relative;z-index:1}
-.wrap{padding:20px 20px 34px}
-
-.line{display:block;width:56px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:14px}
-h1{font:700 32px/1.05 Sora,sans-serif;margin:0 0 8px;text-shadow:0 2px 14px rgba(0,0,0,.6)}
-.tag{margin:0;font-size:16px;font-weight:500;color:var(--gold2);text-shadow:0 1px 8px rgba(0,0,0,.6)}
-.sub{margin:6px 0 0;font-size:13px;color:rgba(255,255,255,.75)}
-
-.list{display:grid;gap:12px}
-.btn{display:flex;align-items:center;gap:14px;min-height:60px;padding:12px 18px;border-radius:14px;font-weight:600;border:1px solid rgba(212,175,55,.45);background:rgba(18,20,25,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform .15s,background .15s,border-color .15s}
-.btn:hover{transform:translateY(-2px);background:rgba(40,36,20,.7);border-color:var(--gold)}
-.btn:focus-visible,.soc a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.btn svg{flex:none;width:22px;height:22px;color:var(--gold)}
-.badge{display:inline-block;vertical-align:2px;margin-left:6px;padding:1px 7px;border:1px solid var(--gold);border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
+.hero{text-align:center;display:flex;flex-direction:column;align-items:center;gap:15px;padding:28px 26px 4px}
+.hero img{display:block;width:180px;height:180px;object-fit:cover;object-position:center;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
+h1{font:700 32px/1.1 Sora,sans-serif;margin:0 0 8px}
+.tag{margin:0;font-size:15px;line-height:1.45;font-weight:500;color:rgba(255,255,255,.82)}
+.wrap{padding:16px 20px 28px;display:grid;gap:16px}
+.card{border-radius:18px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.025);padding:14px;display:grid;gap:10px}
+.card h2{font:700 13px/1.25 Sora,sans-serif;letter-spacing:.055em;margin:0 2px 2px;color:rgba(255,255,255,.83)}
+.btn{display:flex;align-items:center;gap:12px;min-height:60px;padding:12px 14px;border-radius:14px;font-weight:600;line-height:1.35;border:1px solid rgba(255,255,255,.19);background:rgba(255,255,255,.04);transition:transform .15s,background .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.085);border-color:rgba(255,255,255,.40)}
+.btn:focus-visible,.soc a:focus-visible,.group a:focus-visible{outline:2px solid var(--white);outline-offset:3px}
+.btn svg{flex:none;width:22px;height:22px;color:rgba(255,255,255,.8)}
 .btn .t{flex:1}
-.btn small{display:block;font-weight:400;font-size:13px;opacity:.72;margin-top:2px}
-.arrow{opacity:.5}
-
-/* card Treinamentos Corporativos */
-.card{margin-top:22px;border-radius:18px;border:1px solid rgba(212,175,55,.55);background:rgba(18,20,25,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:18px 14px 14px;display:grid;gap:10px}
-.card h2{font:700 18px/1.2 Sora,sans-serif;margin:0 4px 4px;display:flex;align-items:center;gap:10px}
-.card h2::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--gold)}
-.card h2.gold{color:var(--gold)}
-.card .btn{background:rgba(255,255,255,.04);backdrop-filter:none;-webkit-backdrop-filter:none}
-.btn.main{background:var(--gold)!important;color:var(--graf);border-color:var(--gold)}
+.btn small{display:block;font-weight:400;font-size:13px;opacity:.83;margin-top:4px;line-height:1.35}
+.arrow{opacity:.7;flex:none}
+.btn.main{background:var(--gold);color:var(--graf);border-color:var(--gold)}
 .btn.main svg{color:var(--graf)}
-.btn.main small{opacity:.8}
-.btn.main:hover{background:var(--gold2)!important}
-
-/* apostilas: lista que abre */
-details{border-radius:14px;border:1px solid rgba(212,175,55,.45);background:rgba(255,255,255,.04)}
-summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:60px;padding:12px 18px;font-weight:600;border-radius:14px}
-summary::-webkit-details-marker{display:none}
-summary svg{flex:none;width:22px;height:22px;color:var(--gold)}
-summary .t{flex:1}
-summary small{display:block;font-weight:400;font-size:13px;opacity:.72;margin-top:2px}
-.chev{transition:transform .2s;opacity:.6}
-details[open] .chev{transform:rotate(180deg)}
-.subl{display:grid;padding:0 10px 10px}
-.subl a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:48px;padding:10px 12px;border-top:1px solid rgba(255,255,255,.08);font-size:15px}
-.subl a:hover{color:var(--gold2)}
-.subl a span:last-child{opacity:.5;flex:none}
-
-.soc{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn.main small{opacity:.95}
+.btn.main:hover{background:var(--gold2)}
+.group-heading{font-size:13px;color:rgba(255,255,255,.77);font-weight:600;margin:6px 2px 0}
+.group{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.group a{display:flex;align-items:center;justify-content:space-between;min-height:44px;gap:8px;padding:9px 10px;font-size:13px;line-height:1.3;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.15);border-radius:10px}
+.group a span{opacity:.55}
+.group a:hover{background:rgba(255,255,255,.09)}
+.soc{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:5px 0 0}
 .soc a{width:46px;height:46px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(18,20,25,.5);transition:border-color .15s,color .15s}
-.soc a:hover{border-color:var(--gold);color:var(--gold)}
+.soc a:hover{border-color:rgba(255,255,255,.6);color:var(--white)}
 .soc svg{width:20px;height:20px}
-.foot{text-align:center;margin:24px 0 0;font:700 15px Sora,sans-serif;letter-spacing:.4px;color:var(--gold)}
-.copy{text-align:center;margin:6px 0 0;font-size:12px;opacity:.5}
-
-@media(max-width:380px){h1{font-size:28px}}
+.foot{text-align:center;margin:3px 0 0;font:700 15px Sora,sans-serif;letter-spacing:.4px;color:var(--white)}
+.copy{text-align:center;margin:-11px 0 0;font-size:12px;color:rgba(255,255,255,.55)}
+@media(max-width:600px){.hero{gap:12px;padding:18px 20px 0}.hero img{width:140px;height:140px}h1{font-size:28px}.tag{font-size:14px}.wrap{padding-top:14px;gap:14px}}
+@media(max-width:350px){.wrap{padding-left:12px;padding-right:12px}.card{padding:11px}.btn{padding:10px;gap:9px}.hero{padding-left:15px;padding-right:15px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<meta property="og:type" content="website"><meta property="og:url" content="https://oficialdanielvieira.com.br/links/"><meta property="og:title" content="Daniel Vieira | Cursos, mentoria e negócios"><meta property="og:description" content="Conheça os cursos, mentorias e empresas de Daniel Vieira."><meta property="og:image" content="https://oficialdanielvieira.com.br/1787015888861.jpg"><meta name="twitter:card" content="summary_large_image">
-<style>.hero{height:auto;min-height:0;background:var(--bg);display:flex;flex-direction:column;align-items:center;gap:24px;padding:28px 22px 4px}.hero::before{content:'';display:block;width:min(100%,330px);aspect-ratio:1;background:var(--bgimg) center/cover no-repeat;border-radius:50%;flex:none}.hero::after{display:none}.hero>div{width:100%}@media(max-width:600px){.hero{gap:12px;padding:18px 20px 0}.hero::before{width:140px}.hero .line{margin-bottom:9px}.hero h1{font-size:28px}.hero .tag{font-size:14px;line-height:1.4}.hero .sub{margin-top:4px}.wrap{padding-top:14px}.card{margin-top:16px;padding-top:14px}}</style>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','3344912525696546');fbq('track','PageView');</script>
 </head>
 <body>
 <div class="blur" aria-hidden="true"></div>
-
 <div class="page">
-  <header class="hero" role="img" aria-label="Daniel Vieira"><div>
-    <span class="line"></span>
-    <h1>Daniel Vieira</h1>
-    <p class="tag">Ajudando profissionais e empresários a transformar conhecimento e experiência em negócios, autoridade e novas fontes de renda.</p>
-    <p class="sub">🗝️ Família e Patrimônio</p>
-  </div></header>
-  <main class="wrap"><section class="card" aria-labelledby="comece"><h2 id="comece">COMECE POR AQUI</h2><a class="btn main" href="https://oficialdanielvieira.com.br/aplicacao/">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.2 4.8L19.5 9l-3.8 3.6.9 5.2L12 15.4l-4.6 2.4.9-5.2L4.5 9l5.3-1.2L12 3Z"/></svg>
-      <span class="t">Crie seu curso comigo<small>4 semanas, do tema ao curso pronto para vender</small></span>
-      <span class="arrow">→</span>
-    </a>
-<a class="btn" href="https://www.oficialdanielvieira.com.br/mentoria">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><path d="M16 5.5a3 3 0 0 1 0 5.6M18 14c1.7.6 2.8 2.3 3 5"/></svg>
-      <span class="t">Mentoria para Empresários<small>Assista à apresentação e aplique</small></span>
-      <span class="arrow">→</span>
-    </a></section><section class="card" aria-labelledby="cursos"><h2 id="cursos">CURSOS E LIVRO</h2><a class="btn" href="https://axiscorporate.com.br/desenvolvimentoempresarial/">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="m10 8 4 2-4 2V8ZM8 20h8M12 16v4"/></svg>
-      <span class="t">Desenvolvimento Empresarial<small>Curso online, acesso imediato</small></span>
-      <span class="arrow">→</span>
-    </a>
-<a class="btn" href="https://www.decolandoprofissoes.com.br">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v6"/></svg>
-      <span class="t">IDP Educação<small>Cursos profissionalizantes</small></span>
-      <span class="arrow">→</span>
-    </a>
-<a class="btn" href="https://www.amazon.com.br/dp/6528017956">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5.5A2 2 0 0 1 6 4h13v15H6a2 2 0 0 0-2 2V5.5Z"/><path d="M4 19.5A2 2 0 0 1 6 18h13"/></svg>
-      <span class="t">Livro De Zero à Líder<small>Disponível na Amazon</small></span>
-      <span class="arrow">→</span>
-    </a></section><section class="card" aria-labelledby="grupo"><h2 id="grupo">GRUPO AXIS</h2><a class="btn" href="https://axiscorporate.com.br/">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>
-      <span class="t">Axis Consultoria Empresarial<small>Gestão empresarial</small></span>
-      <span class="arrow">→</span>
-    </a>
-<a class="btn" href="https://www.vieai.com.br/">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
-      <span class="t">VieAI<small>Inteligência artificial corporativa</small></span>
-      <span class="arrow">→</span>
-    </a>
-<a class="btn" href="https://www.engeaconstrutora.com.br">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h3a1 1 0 0 1 1 1v11M2 21h20M8 7h2m-2 4h2m-2 4h2m4-8h0m0 4h0m0 4h0"/></svg>
-      <span class="t">Engea Inc.<small>Incorporadora &amp; Imobiliária</small></span>
-      <span class="arrow">→</span>
-    </a>
-<a class="btn" href="https://www.docxi.com.br">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M8.5 16.5c1.2-1.6 2-1.6 2.6 0s1.4 1.6 2.4 0 1.8-1 2.5 0"/></svg>
-      <span class="t">Docxi Sign<small>Assinatura eletrônica</small></span>
-      <span class="arrow">→</span>
-    </a></section><section class="card" aria-labelledby="contato"><h2 id="contato">CONTATO</h2><a class="btn" href="https://wa.me/5519992134087"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.4L3 21l1.8-5A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 8c1 4 3 6 7 7"/></svg><span class="t">WhatsApp comercial</span><span class="arrow">→</span></a></section><div class="soc">
+<header class="hero"><img src="../1787015888861.jpg" alt="Daniel Vieira" width="140" height="140"><div>
+ <h1>Daniel Vieira</h1>
+ <p class="tag">Gere renda nova com o que você já sabe, no seu negócio ou ensinando.</p>
+</div></header>
+<main class="wrap">
+<section class="card" aria-labelledby="comece"><h2 id="comece">COMECE POR AQUI</h2><a class="btn main" href="https://oficialdanielvieira.com.br/venderconhecimento" data-link-name="Venda seu Conhecimento">
+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="m10 8 4 2-4 2V8ZM8 20h8M12 16v4"/></svg><span class="t">Venda seu Conhecimento<small>Curso de entrada, 4 aulas curtas e 3 cadernos, R$ 47</small></span><span class="arrow" aria-hidden="true">→</span>
+</a><a class="btn" href="https://oficialdanielvieira.com.br/aplicacao/" data-link-name="Monte seu curso comigo">
+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.2 4.8L19.5 9l-3.8 3.6.9 5.2L12 15.4l-4.6 2.4.9-5.2L4.5 9l5.3-1.2L12 3Z"/></svg><span class="t">Monte seu curso comigo<small>Mentoria de 4 semanas, do tema ao curso pronto para vender</small></span><span class="arrow" aria-hidden="true">→</span>
+</a></section>
+<section class="card" aria-labelledby="livro"><h2 id="livro">LIVRO</h2><a class="btn" href="https://www.amazon.com.br/dp/6528017956" data-link-name="De Zero à Líder">
+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5.5A2 2 0 0 1 6 4h13v15H6a2 2 0 0 0-2 2V5.5Z"/><path d="M4 19.5A2 2 0 0 1 6 18h13"/></svg><span class="t">De Zero à Líder<small>Disponível na Amazon</small></span><span class="arrow" aria-hidden="true">→</span>
+</a></section>
+<section class="card" aria-labelledby="empresas"><h2 id="empresas">PARA EMPRESAS</h2><a class="btn" href="https://www.oficialdanielvieira.com.br/mentoria" data-link-name="Mentoria para Empresários">
+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><path d="M16 5.5a3 3 0 0 1 0 5.6M18 14c1.7.6 2.8 2.3 3 5"/></svg><span class="t">Mentoria para Empresários</span><span class="arrow" aria-hidden="true">→</span>
+</a><a class="btn" href="https://axiscorporate.com.br/desenvolvimentoempresarial/" data-link-name="Desenvolvimento Empresarial">
+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="m10 8 4 2-4 2V8ZM8 20h8M12 16v4"/></svg><span class="t">Desenvolvimento Empresarial</span><span class="arrow" aria-hidden="true">→</span>
+</a><h3 class="group-heading">Grupo Axis</h3><div class="group"><a href="https://axiscorporate.com.br/" data-link-name="Axis Consultoria">Axis Consultoria<span aria-hidden="true">↗</span></a>
+<a href="https://www.vieai.com.br/" data-link-name="VieAI">VieAI<span aria-hidden="true">↗</span></a>
+<a href="https://engeaconstrutora.com.br/" data-link-name="Engea Inc.">Engea Inc.<span aria-hidden="true">↗</span></a>
+<a href="https://www.docxi.com.br" data-link-name="Docxi Sign">Docxi Sign<span aria-hidden="true">↗</span></a>
+<a href="https://www.decolandoprofissoes.com.br" data-link-name="IDP Educação">IDP Educação<span aria-hidden="true">↗</span></a></div></section>
+<section class="card" aria-labelledby="contato"><h2 id="contato">CONTATO</h2><a class="btn" href="https://wa.me/5519992134087" data-link-name="WhatsApp comercial">
+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.4L3 21l1.8-5A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 8c1 4 3 6 7 7"/></svg><span class="t">WhatsApp comercial</span><span class="arrow" aria-hidden="true">→</span>
+</a><div class="soc">
     <a href="https://www.instagram.com/oficialdanielvieira/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
     <a href="https://www.linkedin.com/in/oficialdanielvieira/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 9h3v12H3V9Zm6 0h2.9v1.7c.5-.9 1.7-1.9 3.6-1.9 3.6 0 4.5 2.3 4.5 5.4V21h-3v-6c0-1.5-.1-3.3-2.1-3.3S12 13.3 12 14.9V21H9V9Z"/></svg></a>
     <a href="https://youtube.com/@oficialdanielvieira" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor"/></svg></a>
     <a href="mailto:comercial@axiscorporate.com.br" aria-label="E-mail: comercial@axiscorporate.com.br"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg></a>
-  </div><p class="foot">Faça mais.</p><p class="copy">comercial@axiscorporate.com.br · © Daniel Vieira</p></main>
-</div>
-<script>document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a||typeof fbq!=='function')return;var nome=(a.getAttribute('aria-label')||a.querySelector('.t')?.childNodes[0]?.textContent||a.innerText||'Link').trim();fbq('trackCustom','CliqueLink',{link_nome:nome,link_destino:a.href,origem:'pagina_links'});},true);</script></body>
+  </div></section>
+<p class="foot">Faça mais.</p><p class="copy">comercial@axiscorporate.com.br · © Daniel Vieira</p>
+</main></div>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a||typeof fbq!=='function')return;var nome=(a.dataset.linkName||a.getAttribute('aria-label')||a.innerText||'Link').trim();fbq('trackCustom','CliqueLink',{link_nome:nome,link_destino:a.href,origem:'pagina_links'});},true);</script>
+</body>
 </html>
-
